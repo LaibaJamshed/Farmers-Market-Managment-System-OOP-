@@ -1,0 +1,14 @@
+Fruits & Vegetables::Banana::10.0::0::C:\Users\Administrator\Desktop\FrontendofFarmers\src\main\resources\com\example\frontendoffarmers\Images\banana.png
+Fruits & Vegetables::Apple::20.0::33::C:\Users\Administrator\Desktop\FrontendofFarmers - Copy\src\main\resources\com\example\frontendoffarmers\Images\apple.png
+Dairy Products::milk::5.0::6::C:\Users\Administrator\Downloads\milk.png
+Spices::Salt::30.0::20::C:\Users\Administrator\Downloads\salt.jpg
+Canned Goods::Pineapple::100.0::4::C:\Users\Administrator\Downloads\Pineapple canned.jpeg
+Spices::Elaichi::21.0::60::C:\Users\Administrator\Downloads\elaichi.jpg
+Fruits & Vegetables::Tomota::45.0::39::C:\Users\Administrator\Downloads\tomato.jpg
+Dairy Products::Cheese::12.0::6::C:\Users\Administrator\Desktop\laiba documents\finalProject\src\main\resources\com\example\frontendoffarmers\Images\cheese.jpg
+Fruits & Vegetables::Avocado::50.0::34::C:\Users\Administrator\Desktop\laiba documents\finalProject\src\main\resources\com\example\frontendoffarmers\Images\avocado.png
+Dairy Products::Yogurt::45.0::3::C:\Users\Administrator\Desktop\laiba documents\finalProject\src\main\resources\com\example\frontendoffarmers\Images\yogurt.png
+Canned Goods::Olives::100.0::32::C:\Users\Administrator\Desktop\laiba documents\finalProject\src\main\resources\com\example\frontendoffarmers\Images\canned olives.jpg
+Frozen Items::Berrries::45.0::23::C:\Users\Administrator\Desktop\laiba documents\finalProject\src\main\resources\com\example\frontendoffarmers\Images\beeries.jpg
+Fruits & Vegetables::Carrot::3.0::80::C:\Users\Administrator\Desktop\laiba documents\finalProject\src\main\resources\com\example\frontendoffarmers\Images\carrot.png
+Fruits & Vegetables::Broccoli::10.0::100::C:\Users\Administrator\Desktop\laiba documents\finalProject\src\main\resources\com\example\frontendoffarmers\Images\broccoli.png

@@ -1,0 +1,10 @@
+abc,123
+123,123
+fatima::azhar::123456789::fatima@gmail.com::abc::Active
+laiba::abdul::2345443::seven@gmail.com::ten::Active
+12::23::4532::k::k::Blocked
+cainoosh::khan::033044050091::ck@gmail.com::abc12345::Blocked
+laiba::jamshed::03000000::laiba50@gmail.com::laiba123::Active
+sara::khan::03000000::abc@gmail.com::123456::Blocked
+fatima::a::12345::f@gmail.com::zxcvbnm1::Active
+laiba::jamshed::03002010002::ab23@gmail.com::laibakhan

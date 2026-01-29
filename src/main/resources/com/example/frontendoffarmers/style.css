@@ -1,0 +1,38 @@
+/* resources/styles.css */
+
+/* ========== ROOT COLOR DEFINITIONS ========== */
+/* style.css */
+.root {
+    -fx-background-image: url("Images/bg.png");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+}
+.root {
+    -fx-background-color: #eaf7ea;
+    -fx-font-family: 'Segoe UI', sans-serif;
+}
+
+.button {
+    -fx-background-color: #a8d5ba;
+    -fx-text-fill: #2e5339;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12;
+    -fx-padding: 8 16;
+}
+
+.button:hover {
+    -fx-background-color: #8fcfb3;
+}
+
+.label {
+    -fx-text-fill: #2e5339;
+    -fx-font-size: 14px;
+}
+
+.card {
+    -fx-background-color: #f6fff5;
+    -fx-padding: 15;
+    -fx-background-radius: 15;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);
+}
